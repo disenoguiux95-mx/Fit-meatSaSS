@@ -1,0 +1,85 @@
+/*Header*/
+.index-header {
+  background-color: rgb(1, 1, 1);
+  height: auto;
+}
+.index-header .nav .nav-item .nav-link {
+  color: white !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-weight: 500;
+  font-size: 1.1rem;
+  padding: 1rem 1.5rem;
+  text-decoration: none;
+}
+.index-header .nav .nav-item .nav-link:focus, .index-header .nav .nav-item .nav-link:active {
+  color: white !important;
+}
+
+.Boomdecarneimg {
+  height: 30rem;
+  width: auto;
+  max-width: 100%;
+}
+
+.contenedor-inferiro-header {
+  width: 45%;
+}
+
+.contenedorInferior-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  padding: 0.5%;
+}
+.contenedorInferior-flex h2 {
+  color: white;
+  font-weight: 700;
+}
+.contenedorInferior-flex p {
+  color: white;
+  font-weight: 400;
+}
+
+.index-header-but {
+  background-color: #ffcc00;
+  color: black;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.index-header-but:active {
+  background-color: black;
+  color: white;
+}
+
+/*Cards de venta*/
+.main-grid-containar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 16px;
+  grid-row-gap: 0px;
+}
+
+.naturales {
+  grid-area: 1/1/2/2;
+}
+
+.Pimienta {
+  grid-area: 1/2/2/3;
+}
+
+.Chipotle {
+  grid-area: 1/3/2/4;
+}
+
+/*Tripack*/
+.Tripack {
+  height: 25rem;
+}
+
+/*# sourceMappingURL=styles.css.map */
